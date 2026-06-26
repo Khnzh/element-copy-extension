@@ -1,0 +1,10 @@
+{
+  "name": "element-copy-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DevTools extension for copying selected elements with inline styles.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {}
+}

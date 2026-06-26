@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Element Copy</title>
+    <link rel="stylesheet" href="panel.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <h1>Element Copy</h1>
+        <p id="status" class="status">Select an element, then copy.</p>
+      </header>
+
+      <section class="actions" aria-label="Copy actions">
+        <button id="copy-clean" class="primary" type="button">Copy Clean</button>
+        <button id="copy-full" type="button">Copy Full</button>
+        <button id="refresh-preview" type="button">Refresh Preview</button>
+      </section>
+
+      <section class="options" aria-label="Copy options">
+        <label><input id="strip-classes" type="checkbox"> Strip classes</label>
+        <label><input id="remove-fixed-dimensions" type="checkbox"> Remove fixed width/height</label>
+        <label><input id="include-children" type="checkbox" checked> Include children</label>
+      </section>
+
+      <textarea id="preview" readonly spellcheck="false" aria-label="Generated HTML preview"></textarea>
+    </main>
+
+    <script src="src/copy-engine.js"></script>
+    <script src="panel.js"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Element Copy",
+  "version": "0.1.0",
+  "description": "Copy the selected DevTools element as inline-styled HTML.",
+  "devtools_page": "devtools.html",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "element-copy@khnzh.local",
+      "strict_min_version": "109.0"
+    }
+  }
+}

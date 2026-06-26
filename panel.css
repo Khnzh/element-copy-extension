@@ -1,0 +1,111 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: Canvas;
+  color: CanvasText;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 100vh;
+  padding: 12px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.status {
+  min-height: 18px;
+  margin: 0;
+  color: color-mix(in srgb, CanvasText 68%, transparent);
+}
+
+.status.error {
+  color: #d93025;
+}
+
+.status.success {
+  color: #137333;
+}
+
+.actions,
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.options {
+  gap: 10px 14px;
+}
+
+label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+button {
+  min-height: 30px;
+  border: 1px solid color-mix(in srgb, CanvasText 22%, transparent);
+  border-radius: 6px;
+  padding: 4px 10px;
+  background: color-mix(in srgb, Canvas 92%, CanvasText);
+  color: CanvasText;
+  cursor: pointer;
+}
+
+button:hover {
+  background: color-mix(in srgb, Canvas 84%, CanvasText);
+}
+
+button.primary {
+  border-color: #1a73e8;
+  background: #1a73e8;
+  color: #fff;
+}
+
+button.primary:hover {
+  background: #1558b0;
+}
+
+textarea {
+  flex: 1;
+  min-height: 260px;
+  width: 100%;
+  resize: none;
+  border: 1px solid color-mix(in srgb, CanvasText 22%, transparent);
+  border-radius: 6px;
+  padding: 10px;
+  background: color-mix(in srgb, Canvas 96%, CanvasText);
+  color: CanvasText;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 12px;
+  line-height: 1.45;
+}
